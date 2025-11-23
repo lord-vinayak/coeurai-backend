@@ -1,0 +1,9 @@
+
+numpy
+pandas
+librosa
+scikit-learn
+joblib
+fastapi
+uvicorn
+sounddevice
